@@ -1,0 +1,17 @@
+.foods {
+    width: 100%;
+    padding: 4rem 2rem 4rem 2rem;
+    background-color: #E1F3F2;
+    border-radius: 1rem;
+}
+
+.foods__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    margin-bottom: 2rem;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+}
+

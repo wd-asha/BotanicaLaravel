@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Nunito-Regular';
+    src: local('Nunito-Regular'), local('Nunito-Regular'),
+    url('../fonts/Nunito-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nunito-Black';
+    src: local('Nunito-Black'), local('Nunito-Black'),
+    url('../fonts/Nunito-Black.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Nunito-Italic';
+    src: local('Nunito-Italic'), local('Nunito-Italic'),
+    url('../fonts/Nunito-Italic.ttf') format('truetype');
+    font-weight: 400;
+    font-style: italic;
+}
+
+@font-face {
+    font-family: 'Nunito-SemiBold';
+    src: local('Nunito-SemiBold'), local('Nunito-SemiBold'),
+    url('../fonts/Nunito-SemiBold.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+}
+
+

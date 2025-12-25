@@ -1,0 +1,250 @@
+.header__container {
+    width: 100%;
+    background-color: #00241A;
+}
+
+.header {
+    padding: 2rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.header__logo {
+    width: 10%;
+    text-decoration: none;
+    display: block;
+}
+
+.header__logo img {
+    width: 100%;
+}
+
+.header__menu {
+    width: 45%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 4rem;
+}
+
+.nav__item {
+    font-family: 'Nunito-Bold', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    color: white;
+    padding: .33rem 1rem;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.nav__item:hover,
+.nav__item_active {
+    color: #84D814;
+}
+
+.header__search {
+    width: 30%;
+    position: relative;
+}
+
+.header__search_box {
+    position: absolute;
+    transform: translateY(-1.5rem);
+    background-color: rgba(255, 255, 255, 1);
+    width: 100%;
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+    padding-bottom: 1rem;
+}
+
+.search-item {
+    display: block;
+    padding: .5rem 1.5rem;
+    text-decoration: none;
+    color: darkgreen;
+    transition: .5s;
+    border-radius: .33rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.search-item:first-child {
+    margin-top: 2.33rem;
+}
+
+.search-item:hover {
+    background-color: rgba(80, 80, 80, 1);
+    color: white;
+}
+
+.header__form {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: .2rem .2rem .2rem 1.33rem;
+    border-radius: 2rem;
+    z-index: 100;
+    position: relative;
+    border: 1px solid black;
+}
+
+.select-category {
+    width: 30%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--text-color);
+}
+
+.search-category {
+    width: 60%;
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    padding: 0 1.66rem;
+    border: none;
+    outline: none;
+}
+
+.search-submit {
+    width: 2.4rem;
+    height: 2.4rem;
+    padding: .5rem;
+    border: none;
+    background-color: #01693A;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.search-submit:hover {
+    background-color: black;
+}
+
+.search-submit img {
+    width: 100%;
+}
+
+.header__items {
+    width: 15%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding-left: 4rem;
+}
+
+.header__account,
+.header__favorites,
+.header__cart {
+    width: 30%;
+    padding: .7rem .9rem .5rem .9rem;
+    cursor: pointer;
+    background-color: transparent;
+    transition: .5s;
+    border-radius: 50%;
+    margin-left: 3.33%;
+    position: relative;
+    display: inline-block;
+}
+
+.header__account:hover,
+.header__favorites:hover,
+.header__cart:hover {
+    background-color: #84D814;
+}
+
+.header__account img,
+.header__favorites img,
+.header__cart img {
+    width: 100%;
+}
+
+.header__account_links {
+    position: absolute;
+    top: 110%;
+    left: 0;
+    background-color: white;
+    border-radius: .4rem;
+    z-index: 100;
+    padding: 1px;
+    opacity: 0;
+    visibility: hidden;
+    transition: .5s;
+}
+
+.headerAccountLinks__show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.header__account_link {
+    display: block;
+    width: 100%;
+    padding: .66rem 2rem .66rem 2rem;
+    color: var(--text-color);
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    text-decoration: none;
+    transition: .3s;
+}
+
+.header__account_link:hover {
+    background-color: #01693A;
+}
+
+.header__account_link:not(:last-of-type) {
+    border-bottom: 1px solid #ddd;
+}
+
+.header__account_link:last-of-type {
+    border-bottom-left-radius: .33rem;
+    border-bottom-right-radius: .33rem;
+}
+.header__account_link:first-of-type {
+    border-top-left-radius: .33rem;
+    border-top-right-radius: .33rem;
+}
+
+.header__account_link:hover {
+    color: white;
+}
+
+.logout_link {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout_link img {
+    width: 15%;
+    padding-right: 4%;
+    position: absolute;
+    left: .33rem
+}
+
+.favorites__count,
+.cart__count {
+    position: absolute;
+    width: 1.33rem;
+    height: 1.33rem;
+    padding: .33rem;
+    border-radius: 50%;
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    color: white;
+    background-color: #01693A;
+    top: -.2rem;
+    right: -.2rem;
+    text-align: center;
+}

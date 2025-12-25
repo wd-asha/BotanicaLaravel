@@ -1,0 +1,43 @@
+.contacts__bar {
+    width: 100%;
+    background-color: #01693A;
+}
+
+.contacts {
+    max-width: 2000px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 1.33rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.contacts__left {
+    width: 50%;
+}
+.contacts__right {
+    width: 50%;
+    text-align: right;
+}
+
+.contacts__phone,
+.contacts__email,
+.contacts__address,
+.contacts__shipping {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: white;
+    display: inline-block;
+}
+
+.contacts__phone,
+.contacts__email {
+    padding: .2rem 3rem .2rem 0;
+}
+
+.contacts__address,
+.contacts__shipping {
+    padding: .2rem 0 .2rem 3rem;
+}

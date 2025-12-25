@@ -1,0 +1,251 @@
+/* blog in main page */
+.frontpage_blog {
+    width: 100%;
+    padding: 3rem 0 10rem 0;
+}
+
+.frontpage_blog__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    margin-bottom: 3rem;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+}
+
+.frontpage_posts {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 6%;
+}
+
+.frontpage_post {
+    width: 26%;
+    border-radius: 1rem;
+    position: relative;
+    box-shadow: 1px 1px 1px #c1d3d2;
+    padding: 1rem 0 0 0;
+    background: linear-gradient(#E1F3F2 0%, #ffffff 100%);
+}
+
+.frontpage_post__image {
+    width: 45%;
+    position: absolute;
+    top: 4.66rem;
+    left: 66.66%;
+}
+
+.frontpage_post__image img {
+    width: 100%;
+    border-radius: .66rem;
+}
+
+.frontpage_post__property {
+    padding: .66rem 2rem 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.frontpage_post__author {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: left;
+    width: 50%;
+    padding-bottom: .5rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+.frontpage_post__date {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: right;
+    width: 50%;
+    padding-bottom: .5rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+
+.frontpage_post__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.5rem;
+    font-weight: 600;
+    padding: 0 10rem 1rem 2rem;
+    color: #01693A;
+    margin-bottom: 1rem;
+    display: block;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.frontpage_post__title:hover {
+    color: #131313;
+}
+
+.frontpage_post__link {
+    display: inline-block;
+    margin: 0 2rem 2rem 2rem;
+    padding: .33rem;
+    font-family: 'Nunito-SemiBold', sans-serif;
+    text-decoration: none;
+    transition: .5s;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--text-color);
+    opacity: .8;
+}
+
+.frontpage_post__link:hover {
+    color: #01693A;
+    opacity: 1;
+}
+
+/* posts in blog page */
+.blog__posts {
+    width: 100%;
+    padding: 6rem 0 8rem 0;
+}
+
+.blog__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.blog__posts {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+.blog_post {
+    width: 45%;
+    position: relative;
+    margin-bottom: -4rem;
+}
+
+.blog_post__image {
+    width: 100%;
+    border-radius: 1rem;
+}
+
+.blog_post__content {
+    transform: translate(-2rem, -30%);
+    padding: 3rem 3rem 2rem 3rem;
+    border-radius: 1rem;
+    background: linear-gradient(#E1F3F2 0%, #ffffff 100%);
+    box-shadow: 1px 1px 1px #d1d3d2;
+}
+
+.blog_post__options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.blog_post__author {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: left;
+    width: 50%;
+    padding-bottom: 1rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+
+.blog_post__date {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: right;
+    width: 50%;
+    padding-bottom: 1rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+
+.blog_post__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 600;
+    color: #01693A;
+    padding: 2rem 0 1rem 0;
+    text-decoration: none;
+    display: block;
+    transition: .5s;
+}
+
+.blog_post__title:hover {
+    opacity: .8;
+}
+
+.blog_post__text {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.blog_post__link {
+    display: inline-block;
+    padding: .33rem;
+    font-family: 'Nunito-SemiBold', sans-serif;
+    text-decoration: none;
+    transition: .5s;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--text-color);
+    opacity: .8;
+}
+
+.blog_post__link:hover {
+    color: #01693A;
+    opacity: 1;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

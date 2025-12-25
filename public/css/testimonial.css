@@ -1,0 +1,132 @@
+.testimonials__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.testimonials_header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eee;
+    padding: 2rem;
+    width: 80%;
+    margin: 4rem auto 2rem auto;
+    border-radius: 1rem;
+}
+
+.testimonials_header__image {
+    width: 10%;
+}
+
+.testimonials_header__image img {
+    width: 100%;
+}
+
+.testimonials_header__content {
+    width: 40%;
+    padding-left: 3rem;
+}
+
+.testimonials_header__icon {
+    width: 3rem;
+    margin-bottom: 1.33rem;
+}
+
+.testimonials_header__icon img {
+    width: 100%;
+}
+
+.testimonials_header__content p {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    color: var(--title-color);
+    text-transform: uppercase;
+    letter-spacing: .05rem;
+    margin-bottom: .66rem;
+}
+
+.testimonials_header__content h4 {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.3rem;
+    color: #01693A;
+    margin-bottom: .5rem;
+}
+
+.testimonials {
+    padding: 0 0 6rem 0 ;
+    margin: 0 auto;
+    width: 80%;
+    columns: 4;
+    column-gap: 2rem;
+}
+
+.testimonial {
+    width: 100%;
+    height: auto;
+    margin-bottom: 2rem;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 1rem;
+    padding: 2rem;
+}
+
+.testimonial__icon {
+    height: 2rem;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.testimonial__icon img {
+    height: 100%;
+}
+
+.testimonial__text {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.testimonial__user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.testimonial__photo {
+    width: 33%;
+    margin-right: 1rem;
+}
+
+.testimonial__photo img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+.testimonial__box {
+    width: 66%;
+}
+
+.testimonial__name {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    margin-bottom: .5rem;
+    color: #01693A;
+}
+
+.testimonial__location {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--text-color);
+}

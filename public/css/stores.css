@@ -1,0 +1,63 @@
+.stores__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.stores {
+    padding: 6rem 0 10rem 0 ;
+    margin: 0 auto;
+    width: 60%;
+}
+
+.store {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.store__image {
+    width: 50%;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.store__image img {
+    width: 100%;
+}
+
+.store__content {
+    width: 50%;
+    padding: 4rem;
+}
+
+.store__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    color: #01693A;
+    margin-bottom: 2rem;
+}
+
+.store__address,
+.store__email,
+.store__phone,
+.store__time {
+    font-family: Nunito-Regular,sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+}
+
+.store__address span:first-of-type,
+.store__email span:first-of-type,
+.store__phone span:first-of-type,
+.store__time span:first-of-type {
+    font-weight: bold;
+}

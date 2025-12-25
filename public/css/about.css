@@ -1,0 +1,71 @@
+.about {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    padding: 0 0 4rem 0;
+    gap: 10%;
+    position: relative;
+}
+
+.about:before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 10%;
+    left: 0;
+    top: 33%;
+    border-top: 2px dashed #84D814;
+    z-index: -1;
+}
+
+.about__item {
+    width: 15%;
+}
+
+.container__image {
+    padding: 3rem;
+}
+
+.about__image {
+    width: 100%;
+    padding: 3rem;
+    position: relative;
+    border-radius: 50%;
+    border-top: 2px dashed transparent;
+    border-right: 2px dashed transparent;
+    border-left: 2px dashed #84D814;
+    border-bottom: 2px dashed #84D814;
+    transform: translateY(1.66rem) rotate(-45deg);
+    background-color: white;
+}
+
+.about__image_down {
+    border-top: 2px dashed #84D814;
+    border-right: 2px dashed #84D814;
+    border-left: 2px dashed transparent;
+    border-bottom: 2px dashed transparent;
+}
+
+.about__image img {
+    width: 100%;
+    transform: rotate(45deg);
+}
+
+.about__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 1.33rem;
+    line-height: 1.66rem;
+    font-weight: 600;
+    text-align: center;
+    color: #01693A;
+    margin-bottom: 1rem;
+}
+
+.about__text {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    text-align: center;
+    color: var(--text-color);
+}

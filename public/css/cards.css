@@ -1,0 +1,50 @@
+.cards {
+    width: 100%;
+    padding: 2rem 2rem 6rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4%;
+}
+
+.card {
+    width: 33%;
+    border-radius: 2rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card__content {
+    position: absolute;
+    width: 100%;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    padding-left: 2rem;
+}
+
+.card__text {
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    color: white;
+    font-size: 1.4rem;
+    line-height: 2rem;
+    text-shadow: 1px 1px 1px rgba(80, 80, 80, 1);
+}
+
+.card__link {
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    color: #01693A;
+    font-size: 1rem;
+    line-height: 3rem;
+    cursor: pointer;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.card__link:hover {
+    color: black;
+}

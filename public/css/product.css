@@ -1,0 +1,249 @@
+.product {
+    padding: 4rem 2rem 4rem 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.product__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.product__images {
+    width: 50%;
+    padding: 0 1rem 0 24rem;
+}
+
+.product__images img {
+    width: 100%;
+}
+
+.product__content {
+    width: 50%;
+    padding: 0 10rem 0 4rem;
+}
+
+.product__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-weight: 600;
+    font-size: 1.66rem;
+    line-height: 1.66rem;
+    margin-bottom: 2rem;
+    color: #01693A;
+}
+
+.product__price {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-weight: 600;
+    font-size: 1.66rem;
+    line-height: 1.66rem;
+    margin-bottom: 2rem;
+    color: #01693A;
+}
+
+.product__anons {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: 2rem;
+    color: var(--text-color);
+}
+
+.product__btns {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product__qty {
+    width: 22%;
+    background-color: #eee;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+#product__qty_minus,
+#product__qty_plus {
+    position: absolute;
+    font-size: 1.33rem;
+    line-height: 2.2rem;
+    border-radius: 50%;
+    text-align: center;
+    width: 2.3rem;
+    height: 2.3rem;
+    cursor: pointer;
+    transition: .5s;
+    background-color: #eee;
+    z-index: 100;
+}
+
+#product__qty_minus:hover {
+    background-color: white;
+}
+#product__qty_plus:hover {
+    background-color: white;
+}
+
+#product__qty_minus {
+    top: .2rem;
+    left: .2rem;
+}
+
+#product__qty_plus {
+    top: .2rem;
+    right: .2rem;
+}
+
+#product__qty_number {
+    width: 100%;
+    text-align: center;
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: black;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    padding: .66rem 1.66rem .66rem 2.66rem;
+    position: relative;
+}
+
+.product__btn {
+    width: 35%;
+    padding: .9rem;
+    background-color: #01693A;
+    color: white;
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    border: none;
+    border-radius: 2rem;
+    outline: none;
+    cursor: pointer;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+    position: relative;
+    transition: transform 0.1s ease, background-color 0.1s ease;
+}
+
+.product__btn:hover {
+    background-color: black;
+}
+
+.product__btn_click {
+    transform: scale(0.8);
+}
+
+.product__options {
+    padding: 3rem 0 2rem 0;
+}
+
+.product__sku,
+.product__category,
+.product__tags {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    margin-bottom: .7rem;
+    color: var(--title-color);
+}
+
+.product__payCards {
+    background-color: #eeeeee;
+    padding: 1.33rem 0 1rem 0;
+}
+
+.payCards__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    font-weight: 600;
+    color: var(--title-color);
+    margin-bottom: .66rem;
+    text-align: center;
+}
+
+.payCards {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.payCard {
+    display: inline-block;
+    width: 3.33rem;
+    margin-right: 1rem;
+}
+
+.payCard img {
+    width: 100%;
+}
+
+.product__desc-spec {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 10rem;
+}
+
+.product__desc {
+    width: 50%;
+    padding: 0 1rem 0 3rem;
+}
+
+.desc__title,
+.spec__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    line-height: 1.3rem;
+    position: relative;
+    color: #01693A;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
+
+.desc__title:before,
+.spec__title:before {
+    content: "";
+    position: absolute;
+    top: 60%;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background-color: #84D814;
+    opacity: .4;
+    z-index: -1;
+}
+
+.desc__text {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.4rem;
+    color: var(--text-color);
+    margin-bottom: .5rem;
+}
+
+.product__spec {
+    width: 50%;
+    padding: 0 0 0 4rem;
+}
+
+.spec__item {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    margin-bottom: .7rem;
+    color: var(--title-color);
+}

@@ -1,0 +1,145 @@
+.differences {
+    width: 100%;
+    padding: 4rem 2rem 0 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.differences__bgImage1 {
+    position: absolute;
+    left: -4rem;
+    top: 70%;
+    width: 16rem;
+    opacity: .5;
+}
+
+.differences__bgImage1 img {
+    width: 100%;
+}
+
+
+.differences__bgImage2 {
+    position: absolute;
+    right: -13rem;
+    top: 60%;
+    width: 30rem;
+    opacity: .5;
+}
+
+.differences__bgImage2 img {
+    width: 100%;
+}
+
+.differences__items {
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.differences__item {
+    width: 80%;
+    margin: 0 auto;
+    padding: 1rem 2.33rem;
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    cursor: pointer;
+    transition: .5s;
+    border: 1px solid #01693A;
+    color: var(--title-color);
+    margin-bottom: 1rem;
+    border-radius: 2rem;
+}
+
+.differences__item:last-child {
+    margin-bottom: 0;
+}
+
+.differences__item:hover,
+.item-active {
+    background-color: #01693A;
+    color: white;
+}
+
+.differences__images {
+    width: 26%;
+    position: relative;
+}
+
+.differences__images img {
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transition: .5s;
+}
+
+.differences__images img:not(:first-child) {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+.differences__images img.image__show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.differences__content {
+    width: 25%;
+    padding-left: 2rem;
+}
+
+.differences__title {
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    font-size: 2.2rem;
+    line-height: 2.2rem;
+    color: #01693A;
+    margin-bottom: 2rem;
+}
+
+.differences__text {
+    font-family: 'Nunito-Regular' , sans-serif;
+    font-size: 1rem;
+    line-height: 1.33rem;
+    color: var(--text-color);
+    margin-bottom: 2rem;
+}
+
+.differences__phoneBox {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.phoneBox__icon {
+    width: 10%;
+}
+
+.phoneBox__icon img {
+    width: 100%;
+}
+
+.phoneBox__phone {
+    width: 90%;
+    padding-left: 1rem;
+}
+
+.phoneBox__text {
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+    margin-bottom: .33rem;
+    color: var(--title-color);
+}
+
+.phoneBox__number {
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+    color: var(--title-color);
+}

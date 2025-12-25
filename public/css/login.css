@@ -1,0 +1,156 @@
+.login__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.login__box {
+    padding: 4rem 0 16rem 0 ;
+    margin: 0 auto;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 4rem;
+}
+
+.login {
+    width: 50%;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.login__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    line-height: 1.3rem;
+    position: relative;
+    color: #01693A;
+    display: inline-block;
+    margin-bottom: 3rem;
+}
+
+.login__title:before {
+    content: "";
+    position: absolute;
+    top: 60%;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background-color: #84D814;
+    opacity: .4;
+    z-index: -1;
+}
+
+.login__form,
+.register__form {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+}
+
+.login__email,
+.login__password,
+.register__password {
+    width: 100%;
+    padding: .66rem 1.33rem;
+    border-radius: 2rem;
+    background-color: white;
+    border: 1px solid #ccc;
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--title-color);
+    margin-bottom: 1.33rem;
+    outline: none;
+}
+
+.login-submit,
+.register-submit {
+    padding: .66rem 2.33rem;
+    font-family: 'Nunito-SemiBold' , sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    cursor: pointer;
+    transition: .5s;
+    border: 1px solid #01693A;
+    background-color: #01693A;
+    color: white;
+    margin-top: 1rem;
+    border-radius: 2rem;
+    outline: none;
+}
+
+.login-submit:hover,
+.register-submit:hover {
+    background-color: black;
+}
+
+.lost__password {
+    display: block;
+    padding: .2rem 0 .2rem .2rem;
+    font-family: Nunito-Regular, sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    text-decoration: none;
+    transition: .5s;
+    color: var(--text-color);
+    text-align: right;
+    margin-bottom: 1rem;
+    opacity: .7;
+}
+
+.lost__password:hover {
+    color: #01693A;
+    opacity: 1;
+}
+
+.register {
+    width: 50%;
+    text-align: center;
+    border: 1px solid #ddd;
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+.register__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-weight: 600;
+    font-size: 1.3rem;
+    line-height: 1.3rem;
+    position: relative;
+    color: #01693A;
+    display: inline-block;
+    margin-bottom: 3rem;
+}
+
+.register__title:before {
+    content: "";
+    position: absolute;
+    top: 60%;
+    left: 0;
+    width: 100%;
+    height: 50%;
+    background-color: #84D814;
+    opacity: .4;
+    z-index: -1;
+}
+
+.register p {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: .8rem;
+    line-height: 1.2rem;
+    color: var(--text-color);
+    margin-top: 2rem;
+}
+
+
+

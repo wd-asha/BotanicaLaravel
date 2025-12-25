@@ -1,0 +1,146 @@
+.delivery {
+    width: 100%;
+    padding: 6rem 2rem 2rem 2rem;
+    position: relative;
+}
+
+.delivery__bgImage {
+    position: absolute;
+    width: 5rem;
+    top: 77%;
+    left: 3%
+}
+
+.delivery__bgImage img {
+    width: 100%;
+}
+
+.delivery__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2.5rem;
+    line-height: 2.5rem;
+    margin-bottom: 3rem;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+}
+
+.delivery__steps {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 0 3rem;
+}
+
+.delivery__step {
+    width: 25%;
+    text-align: center;
+}
+
+.delivery__step_number {
+    font-family: Nunito-black, sans-serif;
+    font-size: 4rem;
+    line-height: 4rem;
+    letter-spacing: .3rem;
+    color: #E1F3F2;
+    opacity: .8;
+    filter: drop-shadow(-2px 0 0 #41A97A) drop-shadow(2px 0 0 #41A97A) drop-shadow(0 -2px 0 #41A97A) drop-shadow(0 2px 0 #41A97A);
+    margin-bottom: .66rem;
+}
+
+.delivery__step_text {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    color: var(--text-color);
+}
+
+.delivery__line {
+    width: 100%;
+    height: .33rem;
+    border-radius: .33rem;
+    background-color: rgba(200, 200, 200, 1);
+    margin-bottom: 3rem;
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.delivery__point {
+    width: 2rem;
+    height: 2rem;
+    border-radius: 50%;
+    background-color: #41A97A;
+}
+
+.delivery__line_color {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    border-radius: .33rem;
+    background-color: #41A97A;
+}
+
+.autoColor {
+    animation: autoColor;
+    animation-duration: 2s;
+    animation-fill-mode: both;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+}
+
+.delivery img#autoRotate {
+    width: 10rem;
+    transition: 5s;
+    transform: translateX(60%);
+}
+
+.autoRotate {
+    animation: autoRotateAnimation;
+    animation-duration: 2s;
+    animation-fill-mode: both;
+    animation-play-state: running;
+    animation-iteration-count: 1;
+    animation-timing-function: ease-in-out;
+}
+
+.autoRotateReverse {
+    animation: autoRotateReverseAnimation;
+    animation-duration: .1s;
+    animation-fill-mode: both;
+    animation-play-state: running;
+    animation-timing-function: linear;
+    animation-iteration-count: 1;
+}
+
+@keyframes autoRotateAnimation {
+    from {
+        transform: translateX(60%);
+    }
+    to {
+        transform: translateX(850%);
+    }
+}
+
+@keyframes autoRotateReverseAnimation {
+    from {
+        transform: translateX(850%);
+    }
+    to {
+        transform: translateX(60%);
+    }
+}
+
+@keyframes autoColor {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}

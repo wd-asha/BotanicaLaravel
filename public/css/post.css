@@ -1,0 +1,236 @@
+.post__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.post_page {
+    padding: 4rem 0 8rem 0 ;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin: 0 auto;
+    width: 66.66%;
+}
+
+.post_page__post {
+    width: 66.66%;
+}
+
+.post {
+    width: 100%;
+}
+
+.post__image {
+    width: 100%;
+    border-radius: 1.33rem;
+    overflow: hidden;
+}
+
+.post__image img {
+    width: 100%;
+    margin-bottom: -10px;
+}
+
+.post__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 600;
+    color: #01693A;
+    padding: 2rem 0 1rem 0;
+}
+
+.post__options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post__author {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: left;
+    width: 50%;
+    padding-bottom: 1rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+
+.post__date {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: .9rem;
+    line-height: .9rem;
+    margin-bottom: .5rem;
+    color: var(--text-color);
+    text-align: right;
+    width: 50%;
+    padding-bottom: 1rem;
+    border-bottom: 1px dotted var(--text-color);
+}
+
+.post__subtitle {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6rem;
+    margin: 2rem 0 1rem 0;
+    color: var(--title-color);
+    opacity: .8;
+}
+
+.post__text {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.6rem;
+    margin-bottom: .66rem;
+    color: var(--text-color);
+}
+
+.post__text_li {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    margin-bottom: .33rem;
+    color: var(--text-color);
+    margin-left: 2rem;
+}
+
+.post__text_li:last-of-type {
+    margin-bottom: 1.33rem;
+}
+
+.post__pics {
+    padding: 1rem 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.post__pic {
+    width: 48%;
+}
+
+.post__pic img {
+    width: 100%;
+}
+
+.post_page__resents {
+    width: 33.33%;
+    height: 300px;
+    margin-right: 5rem;
+}
+
+.search__form {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: .2rem .2rem .2rem 1.33rem;
+    border-radius: 2rem;
+}
+
+.search__box {
+    width: 100%;
+    padding: 2rem;
+    border-radius: .66rem;
+    background-color: #ddd;
+    margin-bottom: 2rem;
+}
+
+.search-word {
+    width: 100%;
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1rem;
+    padding: 0 .5rem;
+    border: none;
+    outline: none;
+    position: relative;
+}
+
+.searchWord-submit {
+    width: 2.1rem;
+    height: 2rem;
+    padding: .4rem .4rem;
+    border: none;
+    background-color: #01693A;
+    border-radius: 50%;
+    color: white;
+    cursor: pointer;
+    transition: .5s;
+}
+
+.searchWord-submit:hover {
+    background-color: black;
+}
+
+.searchWord-submit img {
+    width: 100%;
+}
+
+.recent__posts {
+    width: 100%;
+    padding: 2rem 2rem 0 2rem;
+    border: 1px solid #ddd;
+    border-radius: .66rem;
+}
+
+.recent__posts_title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 1rem;
+    color: var(--title-color);
+    margin-bottom: 2rem;
+}
+
+.recent__post {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2rem;
+}
+
+.recent__image {
+    width: 33.33%;
+}
+
+.recent__image img {
+    width: 100%;
+}
+
+.recent__content {
+    width: 66.66%;
+    padding-left: 1rem;
+}
+
+.recent__title {
+    font-family: Nunito-SemiBold,sans-serif;
+    font-size: 1rem;
+    line-height: 1.2rem;
+    color: #01693A;
+    text-decoration: none;
+    transition: .5s;
+    margin-bottom: 1rem;
+    display: inline-block;
+}
+
+.recent__title:hover {
+    opacity: .8;
+}
+
+.recent__date {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: .7rem;
+    line-height: .7rem;
+    color: var(--text-color);
+}

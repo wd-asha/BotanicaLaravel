@@ -1,0 +1,293 @@
+.frontpage {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-top: 1rem;
+}
+
+.frontpage__categories {
+    width: 33%;
+    background-color: #EAF1EF;
+    border-radius: 1rem;
+    padding: 4rem;
+    background-image: url("../images/orange.png");
+    background-position: center 130%;
+    background-repeat: no-repeat;
+    background-size: 11rem;
+}
+
+.categories__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 1.66rem;
+    line-height: 2rem;
+    color: #01693A;
+    font-weight: 600;
+}
+
+.categories__list {
+    padding: 2rem 0;
+    width: 100%;
+}
+
+.category {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    text-decoration: none;
+}
+
+.category:last-of-type {
+    margin-bottom: 0;
+}
+
+.category:hover .category__title,
+.category:hover .category__text {
+    color: #01693A;
+}
+
+.category__image {
+    width: 10%;
+    padding: 0 .33rem 0 0;
+}
+
+.category__image img {
+    width: 100%;
+}
+
+.category__content {
+    width: 95%;
+    padding-left: 5%;
+}
+
+.category__title {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.66rem;
+    color: var(--title-color);
+    transition: .5s;
+    font-weight: 500;
+}
+
+.category__text {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    color: var(--text-color);
+}
+
+.frontpage__slider {
+    width: 66%;
+    background-color: #EAF1EF;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.slider {
+    width: 100%;
+    position: relative;
+    height: 100%;
+}
+
+.slide {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+    transition: .5s;
+}
+
+.slide-active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.slide img {
+    height: 100%;
+    position: relative;
+}
+
+.slide__content {
+    position: absolute;
+    width: 50%;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    padding: 4rem;
+    z-index: 200;
+}
+
+.slide__aboveTitle {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1.33rem;
+    line-height: 1.33rem;
+    margin-bottom: 1.33rem;
+    color: white;
+    transform: translateX(-10rem);
+    opacity: 0;
+}
+
+.slide__aboveTitle_shift {
+    animation-name: slideAboveTitleShift;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+}
+
+@keyframes slideAboveTitleShift {
+    from {
+        transform: translateX(-10rem);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.slide__title {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 4rem;
+    line-height: 4rem;
+    margin-bottom: 1rem;
+    color: white;
+    transform: translateX(20rem);
+    opacity: 0;
+}
+
+@keyframes slideTitleShift {
+    from {
+        transform: translateX(20rem);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+.slide__title_shift {
+    animation-name: slideTitleShift;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    opacity: 1;
+}
+
+.slide__text {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    margin-bottom: 2rem;
+    color: white;
+    opacity: 0;
+}
+
+.slide__text_shift {
+    animation-name: slideTextShift;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    opacity: 1;
+}
+
+@keyframes slideTextShift {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.slide__link {
+    padding: 1rem 3.66rem 1rem 1.66rem;
+    border-radius: 2rem;
+    text-decoration: none;
+    background-color: white;
+    cursor: pointer;
+    transition: .5s;
+    position: relative;
+    display: inline-block;
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    color: var(--text-color);
+    text-transform: uppercase;
+    border: 1px solid white;
+    transform: translateY(10rem);
+    opacity: 0;
+}
+
+.slide__link:hover {
+    background-color: #01693A;
+    color: white;
+    border: 1px solid #84D814;
+}
+
+.slide__link span {
+    position: absolute;
+    top: .25rem;
+    right: .33rem;
+    font-size: 1rem;
+    line-height: 1rem;
+    display: inline-block;
+    padding: .66rem;
+    border-radius: 50%;
+    color: white;
+    background-color: #84D814;
+}
+
+.slide__link_shift {
+    animation-name: slideLinkShift;
+    animation-duration: 1s;
+    animation-iteration-count: 1;
+    animation-fill-mode: both;
+    opacity: 1;
+}
+
+@keyframes slideLinkShift {
+    from {
+        transform: translateY(10rem);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.pagination {
+    width: 100%;
+    height: 2rem;
+    position: absolute;
+    left: 0;
+    bottom: 2rem;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pag {
+    background-color: #01693A;
+    cursor: pointer;
+    width: 1.66rem;
+    height: 1.66rem;
+    border-radius: 50%;
+    margin: 0 .4rem;
+    transition: .5s;
+    border: 1px solid white;
+    opacity: .8;
+}
+
+.pag:hover,
+.pag-active {
+    background-color: #84D814;
+    opacity: 1;
+}

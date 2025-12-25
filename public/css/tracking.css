@@ -1,0 +1,77 @@
+.tracking__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.tracking__box {
+    padding: 2rem 0 9rem 0 ;
+    margin: 0 auto;
+    width: 50%;
+}
+
+.tracking__box p {
+    width: 66.66%;
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    color: var(--text-color);
+    text-align: center;
+    margin: 2rem auto 0 auto;
+}
+
+.tracking__box img {
+    display: block;
+    width: 40%;
+    margin: 2rem auto 4rem auto;
+}
+
+.tracking__form {
+    width: 50%;
+    background-color: #eee;
+    padding: 3rem;
+    margin: 0 auto;
+}
+
+.tracking__input {
+    width: 100%;
+    background-color: white;
+    padding: .66rem 1.66rem;
+    border-radius: 2rem;
+    color: #01693A;
+    font-size: 1rem;
+    line-height: 1rem;
+    margin-bottom: 1rem;
+    border: none;
+    outline: none;
+}
+
+.tracking__submit {
+    padding: 1rem 2.66rem;
+    background-color: #01693A;
+    border: none;
+    outline: none;
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    text-transform: uppercase;
+    color: white;
+    text-align: center;
+    transition: .5s;
+    cursor: pointer;
+    border-radius: 2rem;
+    margin-top: 1rem;
+    margin-left: 50%;
+    transform: translateX(-50%);
+}
+
+.tracking__submit:hover {
+    background-color: black;
+}
+
+

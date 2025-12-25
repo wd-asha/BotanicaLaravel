@@ -1,0 +1,442 @@
+.account__caption {
+    font-family: 'Nunito-SemiBold', sans-serif;
+    font-size: 2rem;
+    line-height: 2rem;
+    padding: 2rem 0;
+    color: #01693A;
+    text-align: center;
+    font-weight: 600;
+    background-color: #E1F3F2;
+}
+
+.account {
+    padding: 4rem 0 9rem 0 ;
+    margin: 0 auto;
+    width: 75%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.account__menu {
+    width: 27%;
+    background-color: #eee;
+    border-radius: 1rem;
+    border: 2px solid #eee;
+    overflow: hidden;
+}
+
+.account__item {
+    width: 100%;
+    text-decoration: none;
+    transition: .5s;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    border: 1px solid white;
+}
+
+.account__item:first-child {
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+}
+.account__item:last-child {
+    border-bottom-left-radius: 1rem;
+    border-bottom-right-radius: 1rem;
+}
+
+.account__item:hover,
+.account__item_active {
+    background-color: white;
+}
+
+.account__item img {
+    width: 10%;
+    padding-right: 4%;
+    opacity: .66;
+}
+
+.account__item h5 {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    color: #01693A;
+    width: 91%;
+}
+
+.account__content {
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 3px;
+}
+
+.account__wishlist {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding: .33rem 1rem;
+    border: 1px solid #ddd;
+    margin-bottom: .66rem;
+    border-radius: .66rem;
+}
+
+.billing__address {
+    width: 100%;
+    margin-bottom: .66rem;
+}
+
+.billing__address label {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    letter-spacing: .02rem;
+}
+
+.billing__address input {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.33rem;
+    color: var(--text-color);
+    letter-spacing: .02rem;
+    outline: none;
+    padding: .66rem 1.66rem;
+    border-radius: 2rem;
+    border: 1px solid #ccc;
+    width: 50%;
+}
+
+.billing__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    color: #01693A;
+    padding: 1.2rem 1.5rem;
+}
+
+.billing__region {
+    background-color: white;
+    padding: 1.33rem 1rem 0 1rem;
+}
+
+.billing__btn {
+    background-color: white;
+    padding: 1.5rem 1rem 1.5rem 1rem;
+}
+
+.billing__btn button {
+    padding: .8rem 1.5rem;
+    background-color: #01693A;
+    border: none;
+    outline: none;
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: .8rem;
+    line-height: 1rem;
+    text-transform: uppercase;
+    color: white;
+    text-align: center;
+    transition: .5s;
+    cursor: pointer;
+    border-radius: 2rem;
+}
+
+.billing__btn button:hover {
+    background-color: black;
+}
+
+.account__dashboard,
+.account__favorites,
+.account__orders,
+.account__addresses,
+.account__details {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ddd;
+    border-top: 4px solid #01693A;
+    margin-bottom: 2rem;
+    border-bottom-left-radius: .66rem;
+    border-bottom-right-radius: .66rem;
+}
+
+.account__text {
+    font-family: 'Nunito-Regular', sans-serif;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    color: var(--text-color);
+    margin-bottom: 1rem;
+    letter-spacing: .02rem;
+}
+
+.account__text a {
+    color: #01693A;
+    opacity: .8;
+    font-weight: 500;
+    transition: .8s;
+}
+
+.account__text a:hover {
+    opacity: 1;
+}
+
+.wishlist__delete {
+    width: 5%;
+    display: inline-block;
+    font-size: 1.33rem;
+    line-height: 1.33rem;
+    text-decoration: none;
+    transition: .5s;
+    opacity: .66;
+    color: tomato;
+    font-weight: 600;
+    padding: .33rem;
+}
+
+.wishlist__delete:hover {
+    opacity: 1;
+}
+
+.wishlist__image {
+    width: 10%;
+}
+
+.wishlist__image img {
+    width: 100%;
+}
+
+.wishlist__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.2rem;
+    line-height: 1.2rem;
+    color: #01693A;
+    font-weight: 600;
+    width: 40%;
+    display: inline-block;
+    padding: .33rem 1rem;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.wishlist__title:hover {
+    opacity: .8;
+}
+
+.wishlist__stock {
+    width: 25%;
+    font-family: Nunito-Regular,sans-serif;
+    font-size: .9rem;
+    line-height: 1.33rem;
+    color: var(--text-color);
+}
+.wishlist__stock span {
+    width: 25%;
+    font-family: Nunito-Regular,sans-serif;
+    font-size: .8rem;
+    line-height: 1.33rem;
+    color: var(--text-color);
+}
+
+.wishlist__price {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    color: #01693A;
+    width: 10%;
+    display: inline-block;
+    padding: .33rem 1rem;
+    text-decoration: none;
+    transition: .5s;
+}
+
+.wishlist__link {
+    width: 10%;
+    text-align: right;
+    position: relative;
+}
+
+.swiper-slide__cart {
+    position: relative;
+    bottom: 1.33rem;
+    right: 1rem;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    text-decoration: none;
+    transition: .5s;
+    display: inline-block;
+    padding: .5rem;
+    background-color: white;
+    border: 1px solid #01693A;
+    z-index: 1000;
+    cursor: pointer;
+    transform: translateY(50%);
+}
+
+.swiper-slide__cart img.img3 {
+    opacity: 1;
+    visibility: visible;
+    width: 100%;
+}
+
+.swiper-slide__cart img.img4 {
+    position: absolute;
+    top: .5rem;
+    left: .5rem;
+    opacity: 0;
+    visibility: hidden;
+    width: calc(100% - 1rem);
+}
+
+.swiper-slide__cart:hover img.img3 {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.swiper-slide__cart:hover img.img4 {
+    opacity: 1;
+    visibility: visible;
+}
+
+.swiper-slide__cart:hover {
+    background-color: #01693A;
+}
+
+.swiper-slide__cart_click {
+    animation: cartClick .4s ease;
+}
+
+@keyframes cartClick {
+    0% {
+        transform: translateY(50%) scale(1);
+    }
+    50% {
+        transform: translateY(50%) scale(1.3);
+    }
+    100% {
+        transform: translateY(50%) scale(1);
+    }
+}
+
+.product__btn {
+    width: 100%;
+    padding: .7rem 1.33rem;
+    background-color: #01693A;
+    color: white;
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: .8rem;
+    line-height: .8rem;
+    border: none;
+    border-radius: 2rem;
+    outline: none;
+    cursor: pointer;
+    transition: .5s;
+    text-transform: uppercase;
+    text-align: center;
+    text-decoration: none;
+}
+
+.product__btn:hover {
+    background-color: black;
+}
+
+.order {
+    width: 100%;
+    position: relative;
+    padding: .66rem 1rem 1.66rem 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.order__cancel button {
+    position: absolute;
+    top: 0;
+    right: .33rem;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    padding: .6rem;
+    color: red;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: .5s;
+    opacity: .66;
+    background-color: transparent;
+    z-index: 1000;
+}
+
+.order__cancel button:hover {
+    opacity: 1;
+}
+
+.order__title {
+    font-family: Nunito-SemiBold, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.1rem;
+    color: #01693A;
+    font-weight: 600;
+    padding: .33rem 0;
+    width: 25%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.order__status {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    color: #01693A;
+    width: 25%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.order__total {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    color: #01693A;
+    width: 25%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.order__total span {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: 1rem;
+    line-height: 1.66rem;
+    font-weight: 600;
+}
+
+.order__date {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: .9rem;
+    line-height: 1.66rem;
+    color: #01693A;
+    width: 25%;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.order__table {
+    padding-top: 1rem;
+}
+
+.order__table td,
+.order__table td a {
+    font-family: Nunito-Regular, sans-serif;
+    font-size: .9rem;
+    line-height: 1.66rem;
+    color: #01693A;
+    background-color: rgba(240, 240, 240, 1);
+    padding: .2rem 1rem;
+    text-decoration: none;
+}
+
+.order__table td img {
+    width: 4rem;
+    margin-top: .66rem;
+}
